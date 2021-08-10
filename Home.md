@@ -6,6 +6,7 @@ Welcome to the CM_FPGA_FW wiki!
 * Vivado version: 2020.1
 * Base FW repo: CM_FPGA_FW (this repo), which is a fork off the apollo-lhc version of the same repo
 * branch: `feature/summerchain`, which is a branch off `develop`
+* branch of firmware-hls repo: `reduced_config_pr`
 
 ## Build instructions
 See the requirements in the [readme file](https://github.com/cms-L1TK/CM_FPGA_FW/blob/feature/summerchain/README.md). The build is makefile-based with lots of tcl files. Right now the project DOES NOT BUILD TO COMPLETION.
